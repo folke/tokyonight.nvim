@@ -48,6 +48,7 @@ M.extras = {
   xfceterm         = { ext = "theme", url = "https://docs.xfce.org/apps/terminal/advanced", label = "Xfce Terminal" },
   xresources       = { ext = "Xresources", url = "https://wiki.archlinux.org/title/X_resources", label = "Xresources" },
   yazi             = { ext = "toml", url = "https://github.com/sxyazi/yazi", label = "Yazi" },
+  zaly             = { ext = "json", url = "https://github.com/folke/zaly", label = "Zaly", sep = "-" },
   vim              = { ext = "vim", url = "https://vimhelp.org/", label = "Vim", subdir = "colors", sep = "-" },
   vimium           = { ext = "css", url = "https://vimium.github.io/", label = "Vimium" },
   vivaldi          = { ext = "json", url = "https://vivaldi.com", label = "Vivaldi" },
@@ -55,7 +56,8 @@ M.extras = {
   zellij           = { ext = "kdl", url = "https://zellij.dev/", label = "Zellij" },
 }
 
-function M.setup()
+---@param names string[]?
+function M.setup(names)
   local tokyonight = require("tokyonight.theme")
   vim.o.background = "dark"
 
@@ -67,8 +69,9 @@ function M.setup()
     moon = " Moon",
   }
 
+  names = names and #names > 0 and names or nil
   ---@type string[]
-  local names = vim.tbl_keys(M.extras)
+  names = names or vim.tbl_keys(M.extras)
   table.sort(names)
 
   -- tokyonight.setup({ plugins = { all = true } })
@@ -94,6 +97,6 @@ function M.setup()
     end
   end
 end
-M.setup()
+M.setup(arg)
 
 return M

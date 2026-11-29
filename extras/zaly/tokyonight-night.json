@@ -1,0 +1,162 @@
+{
+  "accent": "#ff9e64",
+  "bg": "#1a1b26",
+  "border": "#27a1b9",
+  "borderTitle": {
+    "bold": true,
+    "fg": "#27a1b9"
+  },
+  "code": {
+    "bg": "#16161e-1"
+  },
+  "comment": {
+    "fg": "#565f89",
+    "italic": true
+  },
+  "delim": {
+    "fg": "#89ddff"
+  },
+  "diffAdd": {
+    "bg": "#243e4a"
+  },
+  "diffContext": {
+    "bg": "#1f2231"
+  },
+  "diffDel": {
+    "bg": "#4a272f"
+  },
+  "divider": "#27a1b9",
+  "error": "#db4b4b",
+  "fg": "#c0caf5",
+  "gutter": "#3b4261",
+  "highlight": {
+    "bg": "#292e42",
+    "fg": "#c0caf5"
+  },
+  "id": "tokyonight-night",
+  "info": "#0db9d7",
+  "mdCode": {
+    "bg": "#414868",
+    "fg": "#7aa2f7"
+  },
+  "mdCodeBlock": {
+    "bg": "#16161e-1",
+    "fg": "#c0caf5"
+  },
+  "mdHeading": {
+    "bg": "#24293b",
+    "bold": true,
+    "fg": "#7aa2f7"
+  },
+  "mdHeading1": {
+    "bg": "#24293b",
+    "bold": true,
+    "fg": "#7aa2f7"
+  },
+  "mdHeading2": {
+    "bg": "#2e2a2d",
+    "bold": true,
+    "fg": "#e0af68"
+  },
+  "mdHeading3": {
+    "bg": "#272d2d",
+    "bold": true,
+    "fg": "#9ece6a"
+  },
+  "mdHeading4": {
+    "bg": "#1a2b32",
+    "bold": true,
+    "fg": "#1abc9c"
+  },
+  "mdHeading5": {
+    "bg": "#2a283b",
+    "bold": true,
+    "fg": "#bb9af7"
+  },
+  "mdHeading6": {
+    "bg": "#272538",
+    "bold": true,
+    "fg": "#9d7cd8"
+  },
+  "mdHr": {
+    "bold": true,
+    "fg": "#ff9e64"
+  },
+  "mdLink": {
+    "fg": "#1abc9c",
+    "underline": true
+  },
+  "mdListBullet": {
+    "fg": "#ff9e64"
+  },
+  "mdListChecked": {
+    "fg": "#73daca"
+  },
+  "mdListUnchecked": {
+    "fg": "#7aa2f7"
+  },
+  "mdQuote": {
+    "fg": "#565f89",
+    "italic": false
+  },
+  "mdTable": "#ff9e64",
+  "mdTag": {
+    "fg": "#f7768e"
+  },
+  "mdTagDelimiter": {
+    "fg": "#2ac3de"
+  },
+  "muted": "#545c7e",
+  "name": "Tokyo Night Night",
+  "overlay": {
+    "bg": "#16161e",
+    "fg": "#c0caf5"
+  },
+  "primary": "#7aa2f7",
+  "quiet": {
+    "dim": true,
+    "fg": "#545c7e",
+    "italic": true
+  },
+  "selection": {
+    "bg": "#283457"
+  },
+  "shiki": "tokyo-night",
+  "success": "#1abc9c",
+  "syntaxBoolean": {
+    "fg": "#2ac3de"
+  },
+  "syntaxBracket": {
+    "fg": "#a9b1d6"
+  },
+  "syntaxConstant": {
+    "fg": "#9d7cd8"
+  },
+  "syntaxDelimiter": {
+    "fg": "#89ddff"
+  },
+  "syntaxField": {
+    "fg": "inherit"
+  },
+  "syntaxFunction": {
+    "fg": "#7aa2f7"
+  },
+  "syntaxNumber": {
+    "fg": "#ff9e64"
+  },
+  "syntaxSpecial": {
+    "fg": "#2ac3de"
+  },
+  "syntaxString": {
+    "fg": "#9ece6a"
+  },
+  "title": {
+    "bold": true,
+    "fg": "#7aa2f7"
+  },
+  "ui": {
+    "bg": "#16161e",
+    "fg": "#c0caf5"
+  },
+  "warn": "#e0af68"
+}
