@@ -175,6 +175,7 @@ TokyoNight](https://github.com/enkia/tokyo-night-vscode-theme) theme. Includes
 | [Xfce Terminal](https://docs.xfce.org/apps/terminal/advanced) | [extras/xfceterm](extras/xfceterm) |
 | [Xresources](https://wiki.archlinux.org/title/X_resources) | [extras/xresources](extras/xresources) |
 | [Yazi](https://github.com/sxyazi/yazi) | [extras/yazi](extras/yazi) |
+| [Zaly](https://github.com/folke/zaly) | [extras/zaly](extras/zaly) |
 | [Zathura](https://pwmt.org/projects/zathura/) | [extras/zathura](extras/zathura) |
 | [Zellij](https://zellij.dev/) | [extras/zellij](extras/zellij) |
 
