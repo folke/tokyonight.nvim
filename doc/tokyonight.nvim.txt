@@ -1,4 +1,5 @@
 *tokyonight.nvim.txt*                                     tokyonight.nvim docs
+                                   For Neovim    Last change: 2026 November 29
 
 ==============================================================================
 Table of Contents                          *tokyonight.nvim-table-of-contents*
@@ -19,9 +20,8 @@ Table of Contents                          *tokyonight.nvim-table-of-contents*
 
 A dark and light Neovim <https://github.com/neovim/neovim> theme written in Lua
 <https://www.lua.org> ported from the Visual Studio Code TokyoNight
-<https://github.com/enkia/tokyo-night-vscode-theme> theme. Includes
-|tokyonight.nvim-extra| themes for Kitty
-<https://sw.kovidgoyal.net/kitty/conf.html>, Alacritty
+<https://github.com/enkia/tokyo-night-vscode-theme> theme. Includes extra
+themes for Kitty <https://sw.kovidgoyal.net/kitty/conf.html>, Alacritty
 <https://github.com/alacritty/alacritty>, iTerm <https://iterm2.com/> and Fish
 <https://fishshell.com/docs/current/index.html>.
 
@@ -33,7 +33,7 @@ FEATURES                                *tokyonight.nvim-tokyo-night-features*
 - Terminal colors.
 - Supports all major plugins.
 - Provides TokyoNight <https://github.com/folke/tokyonight.nvim>
-    |tokyonight.nvim-extras| for numerous other applications.
+    extras for numerous other applications.
 
 Supported Plugins ~
 
@@ -269,6 +269,8 @@ Extras ~
 
   Yazi                                extras/yazi
 
+  Zaly                                extras/zaly
+
   Zathura                             extras/zathura
 
   Zellij                              extras/zellij
@@ -303,7 +305,7 @@ USAGE                                      *tokyonight.nvim-tokyo-night-usage*
 
 >vim
     colorscheme tokyonight
-    
+
     " There are also colorschemes for the different styles.
     colorscheme tokyonight-night
     colorscheme tokyonight-storm
@@ -355,11 +357,10 @@ CONFIGURATION                      *tokyonight.nvim-tokyo-night-configuration*
 
   [!IMPORTANT] Set the configuration **BEFORE** loading the color scheme with
   `colorscheme tokyonight`.
-The theme offers four styles: |tokyonight.nvim-storm|, |tokyonight.nvim-moon|,
-|tokyonight.nvim-night|, and |tokyonight.nvim-day|.
+The theme offers four styles: storm, moon, night, and day.
 
-The |tokyonight.nvim-day| style is used when `{ style = "day" }` is passed to
-`setup(options)` or when `vim.o.background = "light"`.
+The day style is used when `{ style = "day" }` is passed to `setup(options)` or
+when `vim.o.background = "light"`.
 
 TokyoNight <https://github.com/folke/tokyonight.nvim> uses the default options,
 unless `setup` is explicitly called.
@@ -389,20 +390,20 @@ Default Options ~
       day_brightness = 0.3, -- Adjusts the brightness of the colors of the **Day** style. Number between 0 and 1, from dull to vibrant colors
       dim_inactive = false, -- dims inactive windows
       lualine_bold = false, -- When `true`, section headers in the lualine theme will be bold
-    
+
       --- You can override specific color groups to use other groups or a hex color
       --- function will be called with a ColorScheme table
       ---@param colors ColorScheme
       on_colors = function(colors) end,
-    
+
       --- You can override specific highlights to use other groups or a hex color
       --- function will be called with a Highlights and ColorScheme table
       ---@param highlights tokyonight.Highlights
       ---@param colors ColorScheme
       on_highlights = function(highlights, colors) end,
-    
+
       cache = true, -- When set to true, the theme will be cached for better performance
-    
+
       ---@type table<string, boolean|{enabled:boolean}>
       plugins = {
         -- enable all plugins when not using lazy.nvim
@@ -518,7 +519,7 @@ You can easily use the color palette for other plugins inside your Neovim
 >lua
     local colors = require("tokyonight.colors").setup() -- pass in any of the config options as explained above
     local util = require("tokyonight.util")
-    
+
     aplugin.background = colors.bg_dark
     aplugin.my_error = util.lighten(colors.red1, 0.3) -- number between 0 and 1. 0 results in white, 1 results in red1
 <
