@@ -1,4 +1,5 @@
 {
+  "$schema": "https://zaly.dev/schemas/theme.schema.json",
   "accent": "#ff9e64",
   "bg": "#24283b",
   "border": "#29a4bd",
