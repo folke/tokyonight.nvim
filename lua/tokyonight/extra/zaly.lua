@@ -19,6 +19,7 @@ function M.generate(colors, _, opts)
   }
   local c = colors
   local ret = vim.json.encode({
+    ["$schema"] = "https://zaly.dev/schemas/theme.schema.json",
     shiki = opts.style ~= "day" and "tokyo-night" or nil,
     name = "Tokyo Night " .. opts.style:gsub("^%l", string.upper),
     id = "tokyonight-" .. opts.style,
