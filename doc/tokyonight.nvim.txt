@@ -1,5 +1,5 @@
 *tokyonight.nvim.txt*                                     tokyonight.nvim docs
-                                   For Neovim    Last change: 2026 November 29
+                                   For Neovim    Last change: 2026 December 13
 
 ==============================================================================
 Table of Contents                          *tokyonight.nvim-table-of-contents*
@@ -421,7 +421,7 @@ Default Options ~
 <
 
 
-OVERRIDING COLORS & HIGHLIGHT GROUPS*tokyonight.nvim-tokyo-night-overriding-colors-&-highlight-groups*
+OVERRIDING COLORS & HIGHLIGHT GROUPS *tokyonight.nvim-tokyo-night-overriding-colors-&-highlight-groups*
 
 How the highlight groups are calculated:
 
