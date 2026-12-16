@@ -67,7 +67,7 @@ function M.generate(colors, _, opts)
     syntaxDelimiter = { fg = c.blue5 },
     syntaxConstant = { fg = c.purple },
     syntaxSpecial = { fg = c.blue1 },
-    syntaxField = { fg = "inherit" },
+    syntaxField = { fg = c.blue },
     syntaxFunction = { fg = c.blue },
 
     mdCode = { bg = c.terminal_black, fg = c.blue },
