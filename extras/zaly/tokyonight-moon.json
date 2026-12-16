@@ -137,7 +137,7 @@
     "fg": "#89ddff"
   },
   "syntaxField": {
-    "fg": "inherit"
+    "fg": "#82aaff"
   },
   "syntaxFunction": {
     "fg": "#82aaff"
