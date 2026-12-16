@@ -98,6 +98,7 @@ hi LspReferenceRead guibg=#3b4261
 hi LspReferenceText guibg=#3b4261
 hi LspReferenceWrite guibg=#3b4261
 hi LspSignatureActiveParameter gui=bold guibg=#28304b
+hi MCursor gui=bold guibg=#ff007c guifg=#c0caf5
 hi MatchParen gui=bold guibg=NONE guifg=#ff9e64
 hi MiniAnimateCursor gui=nocombine guibg=NONE
 hi MiniCompletionActiveParameter gui=underline guibg=NONE
