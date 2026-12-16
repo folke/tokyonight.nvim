@@ -1331,6 +1331,11 @@ local highlights = {
     bg = "#20253a",
     bold = true
   },
+  MCursor = {
+    bg = "#ff007c",
+    bold = true,
+    fg = "#c0caf5"
+  },
   MatchParen = {
     bold = true,
     fg = "#ff9e64"
