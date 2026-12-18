@@ -12,8 +12,8 @@ function M.generate(colors)
 
 set -g mode-style "fg=${blue},bg=${fg_gutter}"
 
-set -g message-style "fg=${blue},bg=${fg_gutter}"
-set -g message-command-style "fg=${blue},bg=${fg_gutter}"
+set -g message-style "fg=${blue},fill=${fg_gutter}"
+set -g message-command-style "fg=${blue},fill=${fg_gutter}"
 
 set -g pane-border-style "fg=${fg_gutter}"
 set -g pane-active-border-style "fg=${blue}"
