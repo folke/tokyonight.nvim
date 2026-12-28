@@ -11,7 +11,7 @@ style:
     fgColor: '${fg}'
     bgColor: '${bg_dark}'
     secondaryTextColor: '${fg_dark}'
-    tertiaryTextColor: '${fg_visual}'
+    tertiaryTextColor: '${green}'
     borderColor: '${fg_gutter}'
   stat_table:
     keyFgColor: '${yellow}'
